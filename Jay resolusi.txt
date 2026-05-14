@@ -2,3 +2,4 @@ Jay resolusi
 - Konsisten belajar pemrograman
 - Membuat beberapa projek IoT
 - Membuat website sendiri
+- Belajar membuat aplikasi android
